@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.461",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.461",
+    "version": "0.1.462",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.462",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.461",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.461"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.462",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.462"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.461/Fluvor-0.1.461-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.461/Fluvor-0.1.461-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.462/Fluvor-0.1.462-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.462/Fluvor-0.1.462-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.461/Fluvor-0.1.461-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.461/Fluvor-0.1.461-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.462/Fluvor-0.1.462-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.462/Fluvor-0.1.462-x64.dmg"
       }
     },
-    "notes": "Control remoto: una foto enviada desde el teléfono ahora llega al agente; una recarga vuelve al chat en vez de a Inicio, y el teléfono ya no recarga por un corte momentáneo del túnel; la ficha de Procesos muestra cuándo hay un proceso en curso. Blueprint no certificado: publicado con --accept-partial-spec."
+    "notes": "Al entrar a un chat desde el teléfono ya no reaparece la última revisión del modo objetivo, y el registro de Fluvor sigue escribiendo después de un error. El aviso de un modelo retirado recomienda «Auto». Blueprint no certificado: publicado con --accept-partial-spec."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-11-28T05:05:07.097Z",
+  "issuedAt": "2026-11-28T15:41:36.724Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "F/Mr/rV4cuJN0vjFFyo+jhx39F3lhi9cphkYkNGBHlrsFpKw2qO1eV7n22hR/jP/DfN5lQvHjJtehFyh6wI9AQ=="
+    "sig": "57iEne0AR0EYmUhQ+CGo608xYwaRyADURguJ+eGzQZdxpeXDtfBEgu7oJg/AV9ySqTfjjAFXoi21KzOGj7j2Cg=="
   }
 }
