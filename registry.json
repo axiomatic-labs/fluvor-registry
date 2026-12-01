@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.464",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.464",
+    "version": "0.1.465",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.465",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.464",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.464"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.465",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.465"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.464/Fluvor-0.1.464-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.464/Fluvor-0.1.464-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.465/Fluvor-0.1.465-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.465/Fluvor-0.1.465-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.464/Fluvor-0.1.464-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.464/Fluvor-0.1.464-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.465/Fluvor-0.1.465-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.465/Fluvor-0.1.465-x64.dmg"
       }
     },
-    "notes": "Control remoto: una versión nueva llega al teléfono apenas se instala en la computadora. Antes, Cloudflare y el teléfono podían seguir usando la app anterior durante horas. Blueprint no certificado: publicado con --accept-partial-spec."
+    "notes": "Ajustes completos en el teléfono: las 17 pestañas con los valores reales de la computadora, guardado de ajustes de proyecto y globales, Vault y credenciales de prueba editables sin revelar secretos, revocar otros dispositivos, y un diseño pensado para el teléfono. Lo que solo puede hacerse en la computadora se muestra deshabilitado con su motivo. Blueprint no certificado: publicado con --accept-partial-spec."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-01T04:31:10.472Z",
+  "issuedAt": "2026-12-01T12:22:42.413Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "ZybdLYEiW2OpZ8eituuc0tBImUsHWCC+BVvrtK9wS4xoGX/sVEJF4YB8djQtsqsAPuRM2tAlsL35OU5+UoT+Cw=="
+    "sig": "/yrsQrPhLb+nhj7Qx/3XM5OIDf181bt48Hq0AwBLrMi82SbefxyNKSRFQ214W82iy/uxs54725JdLA3qYo3oDg=="
   }
 }
