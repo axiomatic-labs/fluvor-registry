@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.463",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.463",
+    "version": "0.1.464",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.464",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.463",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.463"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.464",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.464"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.463/Fluvor-0.1.463-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.463/Fluvor-0.1.463-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.464/Fluvor-0.1.464-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.464/Fluvor-0.1.464-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.463/Fluvor-0.1.463-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.463/Fluvor-0.1.463-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.464/Fluvor-0.1.464-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.464/Fluvor-0.1.464-x64.dmg"
       }
     },
-    "notes": "Control remoto: el teléfono ya no muestra «el mensaje pesa demasiado» sin haber enviado nada, porque deja de guardar su copia del chat en la computadora (una copia corta podía reemplazar el comienzo de la conversación). En el teléfono, la tecla ↵ del teclado baja de línea; el mensaje se envía con el botón. Blueprint no certificado: publicado con --accept-partial-spec."
+    "notes": "Control remoto: una versión nueva llega al teléfono apenas se instala en la computadora. Antes, Cloudflare y el teléfono podían seguir usando la app anterior durante horas. Blueprint no certificado: publicado con --accept-partial-spec."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-01T03:43:28.686Z",
+  "issuedAt": "2026-12-01T04:31:10.472Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "/X2nXVuKWLZuPh9FOZ1T6qGhdigqSWIVXFOClk05beuzzbq8uUABhFbrR1bfDvmVydMInTOAHm80VoGwk96cBw=="
+    "sig": "ZybdLYEiW2OpZ8eituuc0tBImUsHWCC+BVvrtK9wS4xoGX/sVEJF4YB8djQtsqsAPuRM2tAlsL35OU5+UoT+Cw=="
   }
 }
