@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.465",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.465",
+    "version": "0.1.466",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.466",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.465",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.465"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.466",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.466"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.465/Fluvor-0.1.465-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.465/Fluvor-0.1.465-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.466/Fluvor-0.1.466-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.466/Fluvor-0.1.466-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.465/Fluvor-0.1.465-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.465/Fluvor-0.1.465-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.466/Fluvor-0.1.466-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.466/Fluvor-0.1.466-x64.dmg"
       }
     },
-    "notes": "Ajustes completos en el teléfono: las 17 pestañas con los valores reales de la computadora, guardado de ajustes de proyecto y globales, Vault y credenciales de prueba editables sin revelar secretos, revocar otros dispositivos, y un diseño pensado para el teléfono. Lo que solo puede hacerse en la computadora se muestra deshabilitado con su motivo. Blueprint no certificado: publicado con --accept-partial-spec."
+    "notes": "Teléfono: las fichas sobre el composer miden lo mismo cuando caben, el punto de actividad es un badge sobre el ícono de la ficha y la sugerencia del composer muestra «Usar» entero. Blueprint no certificado: publicado con --accept-partial-spec."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-01T12:22:42.413Z",
+  "issuedAt": "2026-12-01T19:37:55.215Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "/yrsQrPhLb+nhj7Qx/3XM5OIDf181bt48Hq0AwBLrMi82SbefxyNKSRFQ214W82iy/uxs54725JdLA3qYo3oDg=="
+    "sig": "2a8SLkVn2e3UO7KWH9f7PGzK//UZ//gVdV/h7JbOJLK0EG/mSXxi2ZmYCABHwgH7Llib1ejz1qoQn4bKD0TrCg=="
   }
 }
