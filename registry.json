@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.466",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.466",
+    "version": "0.1.467",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.467",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.466",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.466"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.467",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.467"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.466/Fluvor-0.1.466-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.466/Fluvor-0.1.466-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.467/Fluvor-0.1.467-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.467/Fluvor-0.1.467-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.466/Fluvor-0.1.466-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.466/Fluvor-0.1.466-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.467/Fluvor-0.1.467-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.467/Fluvor-0.1.467-x64.dmg"
       }
     },
-    "notes": "Teléfono: las fichas sobre el composer miden lo mismo cuando caben, el punto de actividad es un badge sobre el ícono de la ficha y la sugerencia del composer muestra «Usar» entero. Blueprint no certificado: publicado con --accept-partial-spec."
+    "notes": "Teléfono: la ficha de Procesos muestra el loader que gira en el lugar de su ícono mientras hay algo corriendo, en vez del punto de actividad que quedaba desalineado; la ficha de agentes conserva su ícono. Blueprint no certificado: publicado con --accept-partial-spec."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-01T19:37:55.215Z",
+  "issuedAt": "2026-12-02T14:35:50.857Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "2a8SLkVn2e3UO7KWH9f7PGzK//UZ//gVdV/h7JbOJLK0EG/mSXxi2ZmYCABHwgH7Llib1ejz1qoQn4bKD0TrCg=="
+    "sig": "2xzDMSFBeUAe1nNDGEnXaCabuGYS6nVm2uIVXFfD9VmlyizKksKFs1txUp2CQ3bK9xH91GZfQdvTWh8pqlUWCQ=="
   }
 }
