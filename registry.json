@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.467",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.467",
+    "version": "0.1.468",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.468",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.467",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.467"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.468",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.468"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.467/Fluvor-0.1.467-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.467/Fluvor-0.1.467-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.468/Fluvor-0.1.468-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.468/Fluvor-0.1.468-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.467/Fluvor-0.1.467-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.467/Fluvor-0.1.467-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.468/Fluvor-0.1.468-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.468/Fluvor-0.1.468-x64.dmg"
       }
     },
-    "notes": "Teléfono: la ficha de Procesos muestra el loader que gira en el lugar de su ícono mientras hay algo corriendo, en vez del punto de actividad que quedaba desalineado; la ficha de agentes conserva su ícono. Blueprint no certificado: publicado con --accept-partial-spec."
+    "notes": "Nueva familia «Enganche e investigación»: el revisor engagement-critic recorre la app en escritorio y móvil buscando por qué la gente no sigue ni vuelve, y propone cada cambio como hipótesis con su experimento (Automático apagado por defecto). /audit suma la rama «Enganche e investigación», /research prepara, publica y sintetiza entrevistas con personas reales, y los experimentos calculan muestra, SRM y decisión. Blueprint no certificado: publicado con --accept-partial-spec."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-02T14:35:50.857Z",
+  "issuedAt": "2026-12-05T11:28:42.664Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "2xzDMSFBeUAe1nNDGEnXaCabuGYS6nVm2uIVXFfD9VmlyizKksKFs1txUp2CQ3bK9xH91GZfQdvTWh8pqlUWCQ=="
+    "sig": "BIiYGlchP9C0mdyfi/nri5Qo/5caM8YxawVwyg3OBLjlowLeFZA1YvgQp+K8ZMMTm3xL7YjemVAzRKdv6W/lBg=="
   }
 }
