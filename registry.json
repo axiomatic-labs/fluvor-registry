@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.470",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.470",
+    "version": "0.1.471",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.471",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.470",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.470"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.471",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.471"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.470/Fluvor-0.1.470-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.470/Fluvor-0.1.470-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.471/Fluvor-0.1.471-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.471/Fluvor-0.1.471-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.470/Fluvor-0.1.470-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.470/Fluvor-0.1.470-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.471/Fluvor-0.1.471-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.471/Fluvor-0.1.471-x64.dmg"
       }
     },
-    "notes": "Compartir para responder: el invitado ve la actividad del orquestador y todo lo que pasa en la sesión, sólo sin el composer; botón visible junto a las pestañas de sesión con el número de invitados, y el enlace usa siempre la dirección del túnel (sin túnel, el panel ofrece activarlo). Discovery: volver atrás es inmediato con «← Anterior» o «Cambiar» en cada dominio respondido; la pregunta actual queda guardada y vuelve después con lo que habías marcado y escrito. Blueprint no certificado: publicado con --accept-partial-spec."
+    "notes": "Compartir para responder: el invitado ve la tarjeta de actividad del orquestador abierta, también mientras una pregunta espera y aunque entre a mitad de turno; sólo se le oculta el composer. Las tarjetas ya respondidas dejan de quedar congeladas en el chat guardado (también en el teléfono). Blueprint no certificado: publicado con --accept-partial-spec."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-06T18:05:54.220Z",
+  "issuedAt": "2026-12-06T19:15:41.269Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "ABAaHpeLd8l+nqMC4PBSQ2ThKY9KaxxtWPAPCgxIYh/Qd6SUNwSBZLPa3vAAF4ltKYkDrA/HrvUTf7P8iJO8Aw=="
+    "sig": "bTXtepBTLW4bD0hIA+wH7YGyouPj1L86b1Gud4smTTJc9fQPORFcs4gbiSgtViafIx4vd2PqtGuOIdCbFPyyCA=="
   }
 }
