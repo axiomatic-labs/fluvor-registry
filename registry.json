@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.469",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.469",
+    "version": "0.1.470",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.470",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.469",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.469"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.470",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.470"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.469/Fluvor-0.1.469-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.469/Fluvor-0.1.469-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.470/Fluvor-0.1.470-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.470/Fluvor-0.1.470-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.469/Fluvor-0.1.469-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.469/Fluvor-0.1.469-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.470/Fluvor-0.1.470-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.470/Fluvor-0.1.470-x64.dmg"
       }
     },
-    "notes": "Fundación completa desde /scaffold: propone con criterio propio sin copiar un proyecto de referencia, decide las 39 categorías con cifras de costo, compara frameworks de distintos enfoques y planifica las apps que el producto exige. /providers configura cada proveedor tras una sola aprobación: tú aportas tu identidad (cuenta, 2FA) y Fluvor hace el resto; las claves de producción quedan cifradas fuera del alcance de los agentes. Activación de integraciones con verificación real, secretos de CI y primer CI remoto, y panel «Fundación lista». Nuevo: «Compartir para responder», un enlace por el túnel para que otra persona responda las preguntas de una sesión sin poder trabajar en ella. Blueprint no certificado: publicado con --accept-partial-spec."
+    "notes": "Compartir para responder: el invitado ve la actividad del orquestador y todo lo que pasa en la sesión, sólo sin el composer; botón visible junto a las pestañas de sesión con el número de invitados, y el enlace usa siempre la dirección del túnel (sin túnel, el panel ofrece activarlo). Discovery: volver atrás es inmediato con «← Anterior» o «Cambiar» en cada dominio respondido; la pregunta actual queda guardada y vuelve después con lo que habías marcado y escrito. Blueprint no certificado: publicado con --accept-partial-spec."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-06T16:18:32.208Z",
+  "issuedAt": "2026-12-06T18:05:54.220Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "QrdbC0tZmIzvOAsItx2q8pIwkD8/ZmiY3zOtfBQulXcSU46l4OAd9aGJKgbZsF0WCn3rfhfy5x/gCXBTpU40AA=="
+    "sig": "ABAaHpeLd8l+nqMC4PBSQ2ThKY9KaxxtWPAPCgxIYh/Qd6SUNwSBZLPa3vAAF4ltKYkDrA/HrvUTf7P8iJO8Aw=="
   }
 }
