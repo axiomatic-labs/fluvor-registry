@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.472",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.472",
+    "version": "0.1.473",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.473",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.472",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.472"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.473",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.473"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.472/Fluvor-0.1.472-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.472/Fluvor-0.1.472-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.473/Fluvor-0.1.473-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.473/Fluvor-0.1.473-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.472/Fluvor-0.1.472-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.472/Fluvor-0.1.472-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.473/Fluvor-0.1.473-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.473/Fluvor-0.1.473-x64.dmg"
       }
     },
-    "notes": "Las sesiones Claude pueden usar tu Chrome además del navegador de Fluvor: actívalo en Ajustes → Seguridad → «Usar mi Chrome», o usa /chrome <tarea> para hacer una tarea en tu Chrome solo en esa sesión. /providers lo usa cuando un proveedor bloquea el inicio de sesión en el navegador integrado. La caché del índice de código ya no se copia en Time Machine. Blueprint no certificado: publicado con --accept-partial-spec."
+    "notes": "El navegador de Fluvor ya no se queda colgado con páginas que nunca terminan de cargar (como LinkedIn): espera como máximo 30 segundos, sigue trabajando con la página si su contenido ya está listo y libera las demás herramientas de la sesión, incluido Chrome. Blueprint no certificado: publicado con --accept-partial-spec."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-07T13:39:03.602Z",
+  "issuedAt": "2026-12-07T14:52:44.451Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "S/neVi9ekSeGn6CqiN+7ChVHpmdMGBtURjZF/oHWlP5XYKjTY/fq8KwqI34b1WHIvv+e0h7M3I24qDfI+eGADA=="
+    "sig": "j42HIJCThXVk6R+4J3OpI15LvtnDN5wUrLgbbmqBdoPLxs8Qg5BRR/nxBqIoB9ZfgMIM4ZiCnWsULXXxgWouBQ=="
   }
 }
