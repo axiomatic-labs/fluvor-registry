@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.471",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.471",
+    "version": "0.1.472",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.472",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.471",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.471"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.472",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.472"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.471/Fluvor-0.1.471-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.471/Fluvor-0.1.471-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.472/Fluvor-0.1.472-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.472/Fluvor-0.1.472-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.471/Fluvor-0.1.471-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.471/Fluvor-0.1.471-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.472/Fluvor-0.1.472-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.472/Fluvor-0.1.472-x64.dmg"
       }
     },
-    "notes": "Compartir para responder: el invitado ve la tarjeta de actividad del orquestador abierta, también mientras una pregunta espera y aunque entre a mitad de turno; sólo se le oculta el composer. Las tarjetas ya respondidas dejan de quedar congeladas en el chat guardado (también en el teléfono). Blueprint no certificado: publicado con --accept-partial-spec."
+    "notes": "Las sesiones Claude pueden usar tu Chrome además del navegador de Fluvor: actívalo en Ajustes → Seguridad → «Usar mi Chrome», o usa /chrome <tarea> para hacer una tarea en tu Chrome solo en esa sesión. /providers lo usa cuando un proveedor bloquea el inicio de sesión en el navegador integrado. La caché del índice de código ya no se copia en Time Machine. Blueprint no certificado: publicado con --accept-partial-spec."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-06T19:15:41.269Z",
+  "issuedAt": "2026-12-07T13:39:03.602Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "bTXtepBTLW4bD0hIA+wH7YGyouPj1L86b1Gud4smTTJc9fQPORFcs4gbiSgtViafIx4vd2PqtGuOIdCbFPyyCA=="
+    "sig": "S/neVi9ekSeGn6CqiN+7ChVHpmdMGBtURjZF/oHWlP5XYKjTY/fq8KwqI34b1WHIvv+e0h7M3I24qDfI+eGADA=="
   }
 }
