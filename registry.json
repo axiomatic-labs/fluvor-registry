@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.473",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.473",
+    "version": "0.1.474",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.474",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.473",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.473"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.474",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.474"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.473/Fluvor-0.1.473-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.473/Fluvor-0.1.473-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.474/Fluvor-0.1.474-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.474/Fluvor-0.1.474-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.473/Fluvor-0.1.473-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.473/Fluvor-0.1.473-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.474/Fluvor-0.1.474-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.474/Fluvor-0.1.474-x64.dmg"
       }
     },
-    "notes": "El navegador de Fluvor ya no se queda colgado con páginas que nunca terminan de cargar (como LinkedIn): espera como máximo 30 segundos, sigue trabajando con la página si su contenido ya está listo y libera las demás herramientas de la sesión, incluido Chrome. Blueprint no certificado: publicado con --accept-partial-spec."
+    "notes": "El scaffold ya no pierde el trabajo ni parece pegado: la propuesta se escribe por partes en paralelo y cada parte muestra lo que está haciendo (qué piensa, qué decisión escribe, cuánto lleva). Si una parte falla, se repara sola y dice el motivo real; la investigación queda guardada y se reutiliza al relanzar, y los cambios que pides reescriben solo lo que cambia. Blueprint no certificado: publicado con --accept-partial-spec."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-07T14:52:44.451Z",
+  "issuedAt": "2026-12-07T17:04:44.718Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "j42HIJCThXVk6R+4J3OpI15LvtnDN5wUrLgbbmqBdoPLxs8Qg5BRR/nxBqIoB9ZfgMIM4ZiCnWsULXXxgWouBQ=="
+    "sig": "3YVz3ZOZZF9zoDhlIYYQrmVtyxDtt57UXU1DtBjmnbLUfBG/mdik3h3jURRuswCKBrwOCmrl+2QNaf1K1YVRCQ=="
   }
 }
