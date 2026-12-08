@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.476",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.476",
+    "version": "0.1.477",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.477",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.476",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.476"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.477",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.477"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.476/Fluvor-0.1.476-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.476/Fluvor-0.1.476-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.477/Fluvor-0.1.477-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.477/Fluvor-0.1.477-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.476/Fluvor-0.1.476-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.476/Fluvor-0.1.476-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.477/Fluvor-0.1.477-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.477/Fluvor-0.1.477-x64.dmg"
       }
     },
-    "notes": "La propuesta de /scaffold se ve en su propia tarjeta, justo sobre la pregunta, con una tabla de costo mensual por ambiente (tema, monto por ambiente y total) y el resumen con su formato; retomar una propuesta ya no reescribe la tarjeta de una corrida anterior. La propuesta planifica sus ambientes y la revisión pregunta cuáles montar ahora (por defecto solo desarrollo): /providers solo crea cuentas y claves de lo montado, y con la fundación lista /scaffold ofrece montar el siguiente ambiente sin volver a investigar. /providers confirma con qué correo y método se crean las cuentas antes del primer proveedor. Blueprint no certificado: publicado con --accept-partial-spec."
+    "notes": "/scaffold decide más de la fundación: el catálogo, auditado contra estándares de arquitectura y contra el historial de proyectos reales, pasa a 57 categorías e incluye internacionalización completa (RTL, plurales, idioma separado de mercado), arquitectura del código, calidad de código, modelo de datos, seguridad de la aplicación, errores y resiliencia, SEO, IA, contenido, migración, API pública, facturación y más. Lo que ninguna categoría cubre se decide en «Fuera del catálogo». En la tarjeta de revisión, lo que escribas en cualquier pregunta se toma como un cambio y solo «Construir» aprueba. El código de la fundación va en inglés, producción siempre queda planificada y una propuesta guardada se retoma escribiendo solo las categorías nuevas. Blueprint no certificado: publicado con --accept-partial-spec."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-08T00:36:06.895Z",
+  "issuedAt": "2026-12-08T03:28:19.234Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "AEt8votozpeLZAn0Khp6bIaDk7QbY6YtGuutnUGUn2K/DuiPa+pgE8vqO41tjUzSWBaSIlTtLUPiDj+7hD3CAg=="
+    "sig": "VQFW1n2rBbYy4Djna5BeRalaXjsOKod3nQAus+Y4kr/VPj3JpjzSc8ndjqqmlojzRjT57qJpSNfxJmRd0x6sBQ=="
   }
 }
