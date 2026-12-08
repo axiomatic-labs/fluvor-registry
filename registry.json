@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.480",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.480",
+    "version": "0.1.481",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.481",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.480",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.480"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.481",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.481"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.480/Fluvor-0.1.480-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.480/Fluvor-0.1.480-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.481/Fluvor-0.1.481-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.481/Fluvor-0.1.481-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.480/Fluvor-0.1.480-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.480/Fluvor-0.1.480-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.481/Fluvor-0.1.481-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.481/Fluvor-0.1.481-x64.dmg"
       }
     },
-    "notes": "Si un comando que Fluvor corre solo no sirve para el proyecto, el agente propone el correcto y tú lo apruebas en una tarjeta; queda guardado y se ve en Ajustes → Decisiones. Una capa que no aplica (por ejemplo, el build de un sitio estático) solo se omite con tu aprobación. /scaffold ya no marca como faltante una carpeta existente que Fluvor no sabe leer, Flutter construye con una plataforma, y un servidor de desarrollo que no arranca le avisa al agente en su próximo turno. Blueprint no certificado: publicado con --accept-partial-spec."
+    "notes": "Los commits que hace Fluvor (el avance de /scaffold y «Commitear y ejecutar» de los equipos) ya no fallan cuando hay archivos movidos o borrados preparados en git, y usan un mensaje convencional que aceptan las revisiones de commits como commitlint. Blueprint no certificado: publicado con --accept-partial-spec."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-08T22:17:01.982Z",
+  "issuedAt": "2026-12-08T23:06:01.136Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "v8cQ+L/lfJAgJTJHhNH5zKzcehgia1NGEAtQ+0tGFLZDHQ7muU9cXp0cNCKQ2SVFrsv9OhhnpbjcXJ5Yd6VeBA=="
+    "sig": "JzOva2c/v0urfR78DL6iHd50i6A2pS9V1HgkL96oXosVuBAV2inrPtFophT2IcACDmO5NOPHHS2gzpVyQrhWBg=="
   }
 }
