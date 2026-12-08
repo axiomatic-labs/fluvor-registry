@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.475",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.475",
+    "version": "0.1.476",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.476",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.475",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.475"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.476",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.476"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.475/Fluvor-0.1.475-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.475/Fluvor-0.1.475-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.476/Fluvor-0.1.476-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.476/Fluvor-0.1.476-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.475/Fluvor-0.1.475-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.475/Fluvor-0.1.475-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.476/Fluvor-0.1.476-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.476/Fluvor-0.1.476-x64.dmg"
       }
     },
-    "notes": "Baselines y revisores automáticos desde el composer: un botón junto a «Memoria» abre un popup compacto para cambiar las lenses fijas (Normal, Prototipo, Prototipo nuevo) y encender o apagar los revisores automáticos de este proyecto, sin ir a Ajustes. En el teléfono está en «Más». Blueprint no certificado: publicado con --accept-partial-spec."
+    "notes": "La propuesta de /scaffold se ve en su propia tarjeta, justo sobre la pregunta, con una tabla de costo mensual por ambiente (tema, monto por ambiente y total) y el resumen con su formato; retomar una propuesta ya no reescribe la tarjeta de una corrida anterior. La propuesta planifica sus ambientes y la revisión pregunta cuáles montar ahora (por defecto solo desarrollo): /providers solo crea cuentas y claves de lo montado, y con la fundación lista /scaffold ofrece montar el siguiente ambiente sin volver a investigar. /providers confirma con qué correo y método se crean las cuentas antes del primer proveedor. Blueprint no certificado: publicado con --accept-partial-spec."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-07T19:11:50.039Z",
+  "issuedAt": "2026-12-08T00:36:06.895Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "0JWFhqCHZnvBBdk3n/S6/3S0umRRQ8Z5YQbEkVqeuUki8eiDTa1h+BU3EfgDvDUOLExniNo7SR7Pb7keGu1CAg=="
+    "sig": "AEt8votozpeLZAn0Khp6bIaDk7QbY6YtGuutnUGUn2K/DuiPa+pgE8vqO41tjUzSWBaSIlTtLUPiDj+7hD3CAg=="
   }
 }
