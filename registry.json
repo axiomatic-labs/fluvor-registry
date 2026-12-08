@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.479",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.479",
+    "version": "0.1.480",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.480",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.479",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.479"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.480",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.480"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.479/Fluvor-0.1.479-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.479/Fluvor-0.1.479-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.480/Fluvor-0.1.480-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.480/Fluvor-0.1.480-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.479/Fluvor-0.1.479-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.479/Fluvor-0.1.479-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.480/Fluvor-0.1.480-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.480/Fluvor-0.1.480-x64.dmg"
       }
     },
-    "notes": "/scaffold ofrece «Verificar y corregir» sobre una fundación que no quedó lista: vuelve a verificar, corrige solo lo que falla o retoma el plan si la construcción no terminó, y al quedar lista sigue con los proveedores. La verificación espera el trabajo en segundo plano del agente y usa las versiones que fija el proyecto (Node, Flutter y .NET). Fluvor guarda el avance de la fundación con commits, sin secretos ni push. Blueprint no certificado: publicado con --accept-partial-spec."
+    "notes": "Si un comando que Fluvor corre solo no sirve para el proyecto, el agente propone el correcto y tú lo apruebas en una tarjeta; queda guardado y se ve en Ajustes → Decisiones. Una capa que no aplica (por ejemplo, el build de un sitio estático) solo se omite con tu aprobación. /scaffold ya no marca como faltante una carpeta existente que Fluvor no sabe leer, Flutter construye con una plataforma, y un servidor de desarrollo que no arranca le avisa al agente en su próximo turno. Blueprint no certificado: publicado con --accept-partial-spec."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-08T20:41:51.640Z",
+  "issuedAt": "2026-12-08T22:17:01.982Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "LupNUmwSkYYEm0e0Wo4bAzkc9E0M6AHB5OFVoRPdPfJH2ApDeVQ6kNP65roPvIgrOtMgv8AMdjtNMpDXSDsrDg=="
+    "sig": "v8cQ+L/lfJAgJTJHhNH5zKzcehgia1NGEAtQ+0tGFLZDHQ7muU9cXp0cNCKQ2SVFrsv9OhhnpbjcXJ5Yd6VeBA=="
   }
 }
