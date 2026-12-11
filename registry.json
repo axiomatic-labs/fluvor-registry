@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.482",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.482",
+    "version": "0.1.483",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.483",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.482",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.482"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.483",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.483"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.482/Fluvor-0.1.482-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.482/Fluvor-0.1.482-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.483/Fluvor-0.1.483-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.483/Fluvor-0.1.483-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.482/Fluvor-0.1.482-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.482/Fluvor-0.1.482-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.483/Fluvor-0.1.483-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.483/Fluvor-0.1.483-x64.dmg"
       }
     },
-    "notes": "Las tarjetas de estado de /scaffold y /providers ahora siguen a cada etapa: la verificación en curso se ve al final del chat, también en el teléfono, en vez de actualizarse arriba fuera de vista. Blueprint no certificado: publicado con --accept-partial-spec."
+    "notes": "Corrige un reinicio inesperado de Fluvor: ocurría cuando una página abierta en el navegador integrado se cerraba sola, como hacen algunas páginas de inicio de sesión. Ahora el panel vuelve a tu vista previa, la pestaña que se cerró sola se cierra como en cualquier navegador y el agente sigue con un navegador nuevo. El Product Blueprint de esta versión está publicado de forma parcial, sin certificar."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-09T00:12:00.187Z",
+  "issuedAt": "2026-12-11T16:50:59.586Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "1WPWL4OiJJm3d+/lfC4kyiQWTI3Pn1yqJIT/2HichJV2TamCKnE+TEynHEF5JqsaHZpBlWEx0TqDMCmn/nG4Bg=="
+    "sig": "FYxiXfylPqY1BB0zQPONgIWpFsWn7ymo5xOsWsn3bKwPOjH/Br7o1bnN0VxkwYpPR573YxrJjKef/TeTY5nyCQ=="
   }
 }
