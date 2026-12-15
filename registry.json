@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.485",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.485",
+    "version": "0.1.486",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.486",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.485",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.485"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.486",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.486"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.485/Fluvor-0.1.485-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.485/Fluvor-0.1.485-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.486/Fluvor-0.1.486-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.486/Fluvor-0.1.486-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.485/Fluvor-0.1.485-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.485/Fluvor-0.1.485-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.486/Fluvor-0.1.486-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.486/Fluvor-0.1.486-x64.dmg"
       }
     },
-    "notes": "«Traspaso y limpiar» ya no limpia la conversación si el traspaso no quedó guardado: si el turno falla, se detiene o no escribe el traspaso, tu contexto queda intacto y el chat te dice por qué. Además, cuando una conversación ya se compactó tres veces, al terminar un turno aparece una tarjeta que sugiere traspasar y limpiar, explicando por qué; puedes dejarla para después, silenciarla en esa conversación o apagarla en Perfil. Publicado con el Product Blueprint parcial (no certificado)."
+    "notes": "La tarjeta que sugiere «Traspasar y limpiar» aparece cuando termina el trabajo que la frenaba (revisores, procesos en segundo plano), no sólo en el instante en que termina un turno. Product Blueprint no certificado: publicado con --accept-partial-spec."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-15T15:30:37.789Z",
+  "issuedAt": "2026-12-15T15:32:24.561Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "N8VJDKE3Eq9NhtgmFKuWqtBq+eUFi/g2zEAp9bRsvnuh2qvaO5iRCjeuX0UYnAOh+Ru6n30IHpPiSunoxqF6BQ=="
+    "sig": "KS6CD4hqBHp43UfeBkAoxwtIY1Nnn07BXKDvMVNwp/K0KYJrrTXLoKWs3tLO0q3Y11iDoE7Np+cWqSU4sjwiDw=="
   }
 }
