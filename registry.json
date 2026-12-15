@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.484",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.484",
+    "version": "0.1.485",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.485",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.484",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.484"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.485",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.485"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.484/Fluvor-0.1.484-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.484/Fluvor-0.1.484-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.485/Fluvor-0.1.485-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.485/Fluvor-0.1.485-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.484/Fluvor-0.1.484-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.484/Fluvor-0.1.484-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.485/Fluvor-0.1.485-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.485/Fluvor-0.1.485-x64.dmg"
       }
     },
-    "notes": "Al compactar una conversación de Claude vuelve sólo el último juego de lentes, en vez de los cinco más recientes: menos tokens por llamada en conversaciones largas. Blueprint de producto parcial: publicado con --accept-partial-spec, no certificado."
+    "notes": "«Traspaso y limpiar» ya no limpia la conversación si el traspaso no quedó guardado: si el turno falla, se detiene o no escribe el traspaso, tu contexto queda intacto y el chat te dice por qué. Además, cuando una conversación ya se compactó tres veces, al terminar un turno aparece una tarjeta que sugiere traspasar y limpiar, explicando por qué; puedes dejarla para después, silenciarla en esa conversación o apagarla en Perfil. Publicado con el Product Blueprint parcial (no certificado)."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-15T00:34:07.962Z",
+  "issuedAt": "2026-12-15T04:20:54.580Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "MlFi7Ky0m2LdVmrS06NF+xw6E9j0s4LqkKc+zDeiFhydqcNJeIppI3eiVbpH00hEVnuIPV9LDr183efVEsK4Cw=="
+    "sig": "wS+v7sR+aHCcDSbIJaFlQ2YI1okXy53x7HgQZFWtsEFdrGl5MRFQELxcvKfVvE6CREihHA65OW3LiBS+HDEcBQ=="
   }
 }
