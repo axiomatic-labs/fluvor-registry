@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.487",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.487",
+    "version": "0.1.488",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.488",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.487",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.487"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.488",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.488"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.487/Fluvor-0.1.487-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.487/Fluvor-0.1.487-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.488/Fluvor-0.1.488-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.488/Fluvor-0.1.488-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.487/Fluvor-0.1.487-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.487/Fluvor-0.1.487-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.488/Fluvor-0.1.488-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.488/Fluvor-0.1.488-x64.dmg"
       }
     },
-    "notes": "Un turno que Claude inicia por su cuenta (por ejemplo, el aviso de un proceso en segundo plano al reanudar una sesión) ya no da por terminado un mensaje que espera su turno: antes quedaba cerrado sin correr, su skill aparecía como no cargada y el pedido podía ejecutarse dos veces. Product Blueprint no certificado: publicado con --accept-partial-spec."
+    "notes": "Aceptar «Traspasar y limpiar» desde la tarjeta ya no deja el menú / abierto ofreciendo repetirlo, y las acciones de los menús de contexto ya no reemplazan lo que tenías escrito en el composer. Product Blueprint no certificado (publicación con especificación parcial autorizada)."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-15T16:43:36.057Z",
+  "issuedAt": "2026-12-15T19:05:34.779Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "a8eXoqUu3Lq1s12mn3La4K3CjWcf1Uoge5tTHn3rGK3bTlvEh48XasUbKm+pdTCgJdGfYIhhTQFeonh2LztGBw=="
+    "sig": "cdXzmbhZkAi+RN5gUrZ+R0TIvmSpw/tLIRgNBgy5J17dKUyvl4doX9S1p661xdeC8wNTzvokFS5v1PaVW46qBw=="
   }
 }
