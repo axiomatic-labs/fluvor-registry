@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.483",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.483",
+    "version": "0.1.484",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.484",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.483",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.483"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.484",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.484"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.483/Fluvor-0.1.483-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.483/Fluvor-0.1.483-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.484/Fluvor-0.1.484-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.484/Fluvor-0.1.484-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.483/Fluvor-0.1.483-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.483/Fluvor-0.1.483-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.484/Fluvor-0.1.484-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.484/Fluvor-0.1.484-x64.dmg"
       }
     },
-    "notes": "Corrige un reinicio inesperado de Fluvor: ocurría cuando una página abierta en el navegador integrado se cerraba sola, como hacen algunas páginas de inicio de sesión. Ahora el panel vuelve a tu vista previa, la pestaña que se cerró sola se cierra como en cualquier navegador y el agente sigue con un navegador nuevo. El Product Blueprint de esta versión está publicado de forma parcial, sin certificar."
+    "notes": "Al compactar una conversación de Claude vuelve sólo el último juego de lentes, en vez de los cinco más recientes: menos tokens por llamada en conversaciones largas. Blueprint de producto parcial: publicado con --accept-partial-spec, no certificado."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-11T16:50:59.586Z",
+  "issuedAt": "2026-12-15T00:34:07.962Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "FYxiXfylPqY1BB0zQPONgIWpFsWn7ymo5xOsWsn3bKwPOjH/Br7o1bnN0VxkwYpPR573YxrJjKef/TeTY5nyCQ=="
+    "sig": "MlFi7Ky0m2LdVmrS06NF+xw6E9j0s4LqkKc+zDeiFhydqcNJeIppI3eiVbpH00hEVnuIPV9LDr183efVEsK4Cw=="
   }
 }
