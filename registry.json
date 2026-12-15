@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-15T04:20:54.580Z",
+  "issuedAt": "2026-12-15T15:30:37.789Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "wS+v7sR+aHCcDSbIJaFlQ2YI1okXy53x7HgQZFWtsEFdrGl5MRFQELxcvKfVvE6CREihHA65OW3LiBS+HDEcBQ=="
+    "sig": "N8VJDKE3Eq9NhtgmFKuWqtBq+eUFi/g2zEAp9bRsvnuh2qvaO5iRCjeuX0UYnAOh+Ru6n30IHpPiSunoxqF6BQ=="
   }
 }
