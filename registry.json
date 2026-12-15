@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.486",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.486",
+    "version": "0.1.487",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.487",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.486",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.486"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.487",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.487"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.486/Fluvor-0.1.486-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.486/Fluvor-0.1.486-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.487/Fluvor-0.1.487-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.487/Fluvor-0.1.487-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.486/Fluvor-0.1.486-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.486/Fluvor-0.1.486-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.487/Fluvor-0.1.487-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.487/Fluvor-0.1.487-x64.dmg"
       }
     },
-    "notes": "La tarjeta que sugiere «Traspasar y limpiar» aparece cuando termina el trabajo que la frenaba (revisores, procesos en segundo plano), no sólo en el instante en que termina un turno. Product Blueprint no certificado: publicado con --accept-partial-spec."
+    "notes": "Un turno que Claude inicia por su cuenta (por ejemplo, el aviso de un proceso en segundo plano al reanudar una sesión) ya no da por terminado un mensaje que espera su turno: antes quedaba cerrado sin correr, su skill aparecía como no cargada y el pedido podía ejecutarse dos veces. Product Blueprint no certificado: publicado con --accept-partial-spec."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-15T15:32:24.561Z",
+  "issuedAt": "2026-12-15T16:43:36.057Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "KS6CD4hqBHp43UfeBkAoxwtIY1Nnn07BXKDvMVNwp/K0KYJrrTXLoKWs3tLO0q3Y11iDoE7Np+cWqSU4sjwiDw=="
+    "sig": "a8eXoqUu3Lq1s12mn3La4K3CjWcf1Uoge5tTHn3rGK3bTlvEh48XasUbKm+pdTCgJdGfYIhhTQFeonh2LztGBw=="
   }
 }
