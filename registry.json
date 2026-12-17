@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.488",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.488",
+    "version": "0.1.489",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.489",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.488",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.488"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.489",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.489"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.488/Fluvor-0.1.488-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.488/Fluvor-0.1.488-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.489/Fluvor-0.1.489-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.489/Fluvor-0.1.489-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.488/Fluvor-0.1.488-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.488/Fluvor-0.1.488-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.489/Fluvor-0.1.489-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.489/Fluvor-0.1.489-x64.dmg"
       }
     },
-    "notes": "Aceptar «Traspasar y limpiar» desde la tarjeta ya no deja el menú / abierto ofreciendo repetirlo, y las acciones de los menús de contexto ya no reemplazan lo que tenías escrito en el composer. Product Blueprint no certificado (publicación con especificación parcial autorizada)."
+    "notes": "Detener o Esc corta sólo el turno: los procesos en segundo plano siguen corriendo y se detienen desde su fila. Guardar una credencial o cambiar un ajuste ya no deja un mensaje esperando detrás de un proceso en segundo plano: el reinicio espera a que no corra nada y los mensajes siguen llegando al agente. Publicado con el Product Blueprint sin certificar (excepción autorizada)."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-15T19:05:34.779Z",
+  "issuedAt": "2026-12-17T18:29:53.776Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "cdXzmbhZkAi+RN5gUrZ+R0TIvmSpw/tLIRgNBgy5J17dKUyvl4doX9S1p661xdeC8wNTzvokFS5v1PaVW46qBw=="
+    "sig": "dQQfIls+F3/AYgG/LCwrM/mD9MGJTHwaElJTKW2d65Ej9c/7a5PFVK7FU0BWn4FqfjbgId1noKyHaMIDNg4DCQ=="
   }
 }
