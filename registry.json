@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.489",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.489",
+    "version": "0.1.490",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.490",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.489",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.489"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.490",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.490"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.489/Fluvor-0.1.489-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.489/Fluvor-0.1.489-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.490/Fluvor-0.1.490-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.490/Fluvor-0.1.490-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.489/Fluvor-0.1.489-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.489/Fluvor-0.1.489-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.490/Fluvor-0.1.490-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.490/Fluvor-0.1.490-x64.dmg"
       }
     },
-    "notes": "Detener o Esc corta sólo el turno: los procesos en segundo plano siguen corriendo y se detienen desde su fila. Guardar una credencial o cambiar un ajuste ya no deja un mensaje esperando detrás de un proceso en segundo plano: el reinicio espera a que no corra nada y los mensajes siguen llegando al agente. Publicado con el Product Blueprint sin certificar (excepción autorizada)."
+    "notes": "/execute arma planes con menos tareas y más grandes: cada tarea es un bloque de una a dos horas y junta lo que toca la misma pantalla, flujo o módulo, así no repite el arranque, el boceto y la verificación sobre lo mismo. Una división que pidas se respeta. Publicado con el Product Blueprint sin certificar (excepción autorizada)."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-17T18:29:53.776Z",
+  "issuedAt": "2026-12-21T21:55:00.597Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "dQQfIls+F3/AYgG/LCwrM/mD9MGJTHwaElJTKW2d65Ej9c/7a5PFVK7FU0BWn4FqfjbgId1noKyHaMIDNg4DCQ=="
+    "sig": "FJneYmKFLTVgHNhmgzwuFLy++knY4vm4QmTbWKstejCvmONVxwVCY4cgaMKb5Id1gJlTwqtqgrZV06HnLy7vAw=="
   }
 }
