@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.490",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.490",
+    "version": "0.1.491",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.491",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.490",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.490"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.491",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.491"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.490/Fluvor-0.1.490-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.490/Fluvor-0.1.490-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.491/Fluvor-0.1.491-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.491/Fluvor-0.1.491-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.490/Fluvor-0.1.490-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.490/Fluvor-0.1.490-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.491/Fluvor-0.1.491-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.491/Fluvor-0.1.491-x64.dmg"
       }
     },
-    "notes": "/execute arma planes con menos tareas y más grandes: cada tarea es un bloque de una a dos horas y junta lo que toca la misma pantalla, flujo o módulo, así no repite el arranque, el boceto y la verificación sobre lo mismo. Una división que pidas se respeta. Publicado con el Product Blueprint sin certificar (excepción autorizada)."
+    "notes": "Desde el teléfono ya se puede escribir a un proyecto abierto en otra ventana de la computadora; antes esos mensajes se perdían sin aviso. Un mensaje que no se puede enviar queda marcado «no enviado» con su motivo. Product Blueprint no certificado: release publicado con --accept-partial-spec."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-21T21:55:00.597Z",
+  "issuedAt": "2026-12-22T18:55:30.817Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "FJneYmKFLTVgHNhmgzwuFLy++knY4vm4QmTbWKstejCvmONVxwVCY4cgaMKb5Id1gJlTwqtqgrZV06HnLy7vAw=="
+    "sig": "ihSO4SlJHHQQ8yUGMi3agIq+3YHOc7wBMMNcZPyhRy1moBbNxh3wGqzZZumptlKydRmNjJQhLwwbJyUwx6b2Bw=="
   }
 }
