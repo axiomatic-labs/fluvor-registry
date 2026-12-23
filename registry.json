@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.493",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.493",
+    "version": "0.1.494",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.494",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.493",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.493"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.494",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.494"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.493/Fluvor-0.1.493-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.493/Fluvor-0.1.493-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.494/Fluvor-0.1.494-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.494/Fluvor-0.1.494-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.493/Fluvor-0.1.493-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.493/Fluvor-0.1.493-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.494/Fluvor-0.1.494-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.494/Fluvor-0.1.494-x64.dmg"
       }
     },
-    "notes": "Auditoría de visibilidad en buscadores e IA: las ramas ya no se bloquean cuando el agente busca enlaces con grep, y la tarjeta de sitio avisa cuando no encontró el dominio de producción en el código. Product Blueprint publicado de forma parcial, no certificado."
+    "notes": "Equipos: la fusión ya no se da por fallida cuando la sesión de integración espera su suite en segundo plano, y el tablero del equipo se puede usar en el teléfono (se desplaza entero, título a todo el ancho, encabezado compacto). Product Blueprint publicado de forma parcial, no certificado."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-23T15:07:51.080Z",
+  "issuedAt": "2026-12-23T18:30:36.144Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "k6b4Tfe11YBtgwhGl6TwJTg2nihnL0F+qyY+f/blnKP2wlmGdn7h8Qo1omv9HcRQF7eUA/tby2NGp6yEONEfDA=="
+    "sig": "wXqnOU98HJA1XJyJsd4wZpHjACazSmro3skofqs5QIiJu2esMNM1tnAMvQ+2pkSTobp6ot//ZUXIeLiPx/Y5Bg=="
   }
 }
