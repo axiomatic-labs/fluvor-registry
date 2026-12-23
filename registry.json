@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.491",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.491",
+    "version": "0.1.492",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.492",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.491",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.491"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.492",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.492"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.491/Fluvor-0.1.491-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.491/Fluvor-0.1.491-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.492/Fluvor-0.1.492-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.492/Fluvor-0.1.492-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.491/Fluvor-0.1.491-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.491/Fluvor-0.1.491-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.492/Fluvor-0.1.492-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.492/Fluvor-0.1.492-x64.dmg"
       }
     },
-    "notes": "Desde el teléfono ya se puede escribir a un proyecto abierto en otra ventana de la computadora; antes esos mensajes se perdían sin aviso. Un mensaje que no se puede enviar queda marcado «no enviado» con su motivo. Product Blueprint no certificado: release publicado con --accept-partial-spec."
+    "notes": "Nueva opción en /audit: Visibilidad en buscadores e IA. Fluvor rastrea el sitio, un agente recomienda las ramas que necesita el proyecto (marcadas con su motivo) y revisa cada una: rastreo, canónicas, JavaScript, on-page, contenido, datos estructurados, rendimiento, idiomas, búsqueda con IA, local, comercio, noticias, apps y medición. Product Blueprint publicado de forma parcial, no certificado."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-22T18:55:30.817Z",
+  "issuedAt": "2026-12-23T13:57:02.606Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "ihSO4SlJHHQQ8yUGMi3agIq+3YHOc7wBMMNcZPyhRy1moBbNxh3wGqzZZumptlKydRmNjJQhLwwbJyUwx6b2Bw=="
+    "sig": "6aSW4S/ruAyfM7jS9TaBcB/4OknR/k+nTavdQo6g34QgHJk2j6BqbGDJ9CYPC7tTiYw4UHGdv7p/0xfyg7HRCA=="
   }
 }
