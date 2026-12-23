@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.492",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.492",
+    "version": "0.1.493",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.493",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.492",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.492"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.493",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.493"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.492/Fluvor-0.1.492-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.492/Fluvor-0.1.492-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.493/Fluvor-0.1.493-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.493/Fluvor-0.1.493-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.492/Fluvor-0.1.492-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.492/Fluvor-0.1.492-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.493/Fluvor-0.1.493-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.493/Fluvor-0.1.493-x64.dmg"
       }
     },
-    "notes": "Nueva opción en /audit: Visibilidad en buscadores e IA. Fluvor rastrea el sitio, un agente recomienda las ramas que necesita el proyecto (marcadas con su motivo) y revisa cada una: rastreo, canónicas, JavaScript, on-page, contenido, datos estructurados, rendimiento, idiomas, búsqueda con IA, local, comercio, noticias, apps y medición. Product Blueprint publicado de forma parcial, no certificado."
+    "notes": "Auditoría de visibilidad en buscadores e IA: las ramas ya no se bloquean cuando el agente busca enlaces con grep, y la tarjeta de sitio avisa cuando no encontró el dominio de producción en el código. Product Blueprint publicado de forma parcial, no certificado."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-23T13:57:02.606Z",
+  "issuedAt": "2026-12-23T15:07:51.080Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "6aSW4S/ruAyfM7jS9TaBcB/4OknR/k+nTavdQo6g34QgHJk2j6BqbGDJ9CYPC7tTiYw4UHGdv7p/0xfyg7HRCA=="
+    "sig": "k6b4Tfe11YBtgwhGl6TwJTg2nihnL0F+qyY+f/blnKP2wlmGdn7h8Qo1omv9HcRQF7eUA/tby2NGp6yEONEfDA=="
   }
 }
