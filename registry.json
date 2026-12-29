@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.495",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.495",
+    "version": "0.1.496",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.496",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.495",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.495"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.496",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.496"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.495/Fluvor-0.1.495-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.495/Fluvor-0.1.495-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.496/Fluvor-0.1.496-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.496/Fluvor-0.1.496-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.495/Fluvor-0.1.495-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.495/Fluvor-0.1.495-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.496/Fluvor-0.1.496-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.496/Fluvor-0.1.496-x64.dmg"
       }
     },
-    "notes": "Seguridad: siete lentes nuevas (identidad, cadena de suministro, agentes de IA, detección, respuesta a incidentes, abuso y nube), /incident para responder un incidente paso a paso, /audit «Preparación ante incidentes», pentest de caja negra y re-prueba, revisión de dependencias contra el registro público y aviso de vulnerabilidades con plazos. Intención: las decisiones de negocio que no dijiste se preguntan antes de construir, y un pedido vago como «hazlo más realista» o «más profesional» se traduce a técnicas concretas y se muestra como tarjeta. Lentes nuevas de gráficos y sensación de juego. El release sale con el Product Blueprint sin certificar (--accept-partial-spec)."
+    "notes": "Perfil: nueva opción «Interpretar cada pedido». Encendida, antes de actuar el asistente muestra en una tarjeta cómo entendió tu pedido (qué quieres, el alcance, por dónde empieza y qué supuso), también en preguntas. Apagada, la tarjeta sigue apareciendo sólo cuando pides una calidad con palabras vagas. El release sale con el Product Blueprint sin certificar (--accept-partial-spec)."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-29T18:03:35.172Z",
+  "issuedAt": "2026-12-29T20:45:27.606Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "U91zGgoPMACKB8+BF6zRELAchExilXheUhirRguGVLdyDFmRR0lvkp+VaQ1jzQ2NNULPgJspqVsuXdJ2xmnOBg=="
+    "sig": "a+hGPoMToYQOu5315B2vD6zxXJIKCPkRMeKEWwtdZ9Tz8hMrQZU73tdk0QJbLhGKwVk604cHsGGiX9P7WPvuDQ=="
   }
 }
