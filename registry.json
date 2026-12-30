@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.496",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.496",
+    "version": "0.1.497",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.497",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.496",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.496"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.497",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.497"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.496/Fluvor-0.1.496-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.496/Fluvor-0.1.496-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.497/Fluvor-0.1.497-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.497/Fluvor-0.1.497-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.496/Fluvor-0.1.496-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.496/Fluvor-0.1.496-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.497/Fluvor-0.1.497-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.497/Fluvor-0.1.497-x64.dmg"
       }
     },
-    "notes": "Perfil: nueva opción «Interpretar cada pedido». Encendida, antes de actuar el asistente muestra en una tarjeta cómo entendió tu pedido (qué quieres, el alcance, por dónde empieza y qué supuso), también en preguntas. Apagada, la tarjeta sigue apareciendo sólo cuando pides una calidad con palabras vagas. El release sale con el Product Blueprint sin certificar (--accept-partial-spec)."
+    "notes": "Ejecutar con un equipo funciona con planes de cualquier tamaño: un plan de más de 30 tareas ya no falla al aprobarse con «No se pudo repartir el plan», y un id de tarea con mayúsculas o acentos tampoco rompe el reparto. El Product Blueprint de esta versión no está certificado (publicación parcial autorizada)."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-29T20:45:27.606Z",
+  "issuedAt": "2026-12-30T01:38:22.748Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "a+hGPoMToYQOu5315B2vD6zxXJIKCPkRMeKEWwtdZ9Tz8hMrQZU73tdk0QJbLhGKwVk604cHsGGiX9P7WPvuDQ=="
+    "sig": "3MZ0zoOfxh2ByL9nmY/zSqwtJUqRs0675tqhkaHAmKwBFDni2nkUaozd0O/h+/cQOLiiT0edq9U0IX4EaUcyBA=="
   }
 }
