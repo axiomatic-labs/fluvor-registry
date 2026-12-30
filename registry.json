@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.498",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.498",
+    "version": "0.1.499",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.499",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.498",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.498"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.499",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.499"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.498/Fluvor-0.1.498-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.498/Fluvor-0.1.498-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.499/Fluvor-0.1.499-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.499/Fluvor-0.1.499-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.498/Fluvor-0.1.498-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.498/Fluvor-0.1.498-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.499/Fluvor-0.1.499-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.499/Fluvor-0.1.499-x64.dmg"
       }
     },
-    "notes": "Un equipo se puede descartar en cualquier estado, desde el tablero o la barra lateral, y la confirmación permite borrar también sus worktrees y ramas; un equipo detenido se muestra como cancelado. El código nuevo se escribe en inglés: si el proyecto, un plan o el pedido ya nombran código en otro idioma, Fluvor te pregunta una vez antes de cambiar nada o de proponer un plan. El Product Blueprint de esta versión no está certificado (publicación parcial autorizada)."
+    "notes": "La tarjeta de /scaffold abre con el mapa del proyecto: personas, zonas, piezas explicadas en una línea, lo pendiente punteado y una leyenda; las flechas rodean las piezas y tocar una abre su decisión. La tabla «Qué se construye» ya no corta palabras y se apila en pantallas angostas. La opción de ambientes muestra sólo la cifra del costo. Publicado con el Product Blueprint parcial (--accept-partial-spec)."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-30T03:15:21.026Z",
+  "issuedAt": "2026-12-30T20:26:23.727Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "1nV1kNxm0+CI9bv7adJiYFijZphwrnSPWE/msTWO8+JC/nFAEMfiGSe0TOwFBHfO4zzS6fzYzaFjYGPuP2HKDw=="
+    "sig": "8mY1eIhPuDzkRsYdph+kunuG99FAuR6vjsuMUWcp57GsvwLbKjKLVLzV0GZbBfB3XCFM9qN+RGFFQBJ7Xu23DA=="
   }
 }
