@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.497",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.497",
+    "version": "0.1.498",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.498",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.497",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.497"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.498",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.498"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.497/Fluvor-0.1.497-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.497/Fluvor-0.1.497-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.498/Fluvor-0.1.498-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.498/Fluvor-0.1.498-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.497/Fluvor-0.1.497-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.497/Fluvor-0.1.497-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.498/Fluvor-0.1.498-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.498/Fluvor-0.1.498-x64.dmg"
       }
     },
-    "notes": "Ejecutar con un equipo funciona con planes de cualquier tamaño: un plan de más de 30 tareas ya no falla al aprobarse con «No se pudo repartir el plan», y un id de tarea con mayúsculas o acentos tampoco rompe el reparto. El Product Blueprint de esta versión no está certificado (publicación parcial autorizada)."
+    "notes": "Un equipo se puede descartar en cualquier estado, desde el tablero o la barra lateral, y la confirmación permite borrar también sus worktrees y ramas; un equipo detenido se muestra como cancelado. El código nuevo se escribe en inglés: si el proyecto, un plan o el pedido ya nombran código en otro idioma, Fluvor te pregunta una vez antes de cambiar nada o de proponer un plan. El Product Blueprint de esta versión no está certificado (publicación parcial autorizada)."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-30T01:38:22.748Z",
+  "issuedAt": "2026-12-30T03:15:21.026Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "3MZ0zoOfxh2ByL9nmY/zSqwtJUqRs0675tqhkaHAmKwBFDni2nkUaozd0O/h+/cQOLiiT0edq9U0IX4EaUcyBA=="
+    "sig": "1nV1kNxm0+CI9bv7adJiYFijZphwrnSPWE/msTWO8+JC/nFAEMfiGSe0TOwFBHfO4zzS6fzYzaFjYGPuP2HKDw=="
   }
 }
