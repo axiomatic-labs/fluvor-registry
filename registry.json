@@ -1,22 +1,22 @@
 {
   "latest": {
-    "version": "0.1.499",
-    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.499",
+    "version": "0.1.500",
+    "url": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.500",
     "urls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.499",
-      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.499"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.500",
+      "x64": "https://github.com/axiomatic-labs/fluvor-registry/releases/tag/v0.1.500"
     },
     "downloadUrls": {
-      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.499/Fluvor-0.1.499-arm64.dmg",
-      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.499/Fluvor-0.1.499-x64.dmg"
+      "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.500/Fluvor-0.1.500-arm64.dmg",
+      "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.500/Fluvor-0.1.500-x64.dmg"
     },
     "downloads": {
       "darwin": {
-        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.499/Fluvor-0.1.499-arm64.dmg",
-        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.499/Fluvor-0.1.499-x64.dmg"
+        "arm64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.500/Fluvor-0.1.500-arm64.dmg",
+        "x64": "https://github.com/axiomatic-labs/fluvor-releases/releases/download/v0.1.500/Fluvor-0.1.500-x64.dmg"
       }
     },
-    "notes": "La tarjeta de /scaffold abre con el mapa del proyecto: personas, zonas, piezas explicadas en una línea, lo pendiente punteado y una leyenda; las flechas rodean las piezas y tocar una abre su decisión. La tabla «Qué se construye» ya no corta palabras y se apila en pantallas angostas. La opción de ambientes muestra sólo la cifra del costo. Publicado con el Product Blueprint parcial (--accept-partial-spec)."
+    "notes": "Claude vuelve a cobrar a tu cuenta: una ANTHROPIC_API_KEY guardada en el vault de un proyecto (la de tu app) ya no reemplaza tu plan en sesiones, sugerencias ni traspasos; los comandos del agente, los servidores de desarrollo y la terminal la siguen recibiendo. Un rechazo de la API (por ejemplo «Credit balance is too low») se muestra como tarjeta de error con qué revisar, no como respuesta del asistente, y la sugerencia del composer ya no ofrece ese texto. Publicada con el Product Blueprint sin certificar (--accept-partial-spec)."
   },
   "licenses": {
     "958121979a092ccda32427013dcc91f883d8ea0b0546eb5ccc1d132eff06baa1": {
@@ -29,10 +29,10 @@
       "revoked": false
     }
   },
-  "issuedAt": "2026-12-30T20:26:23.727Z",
+  "issuedAt": "2026-12-31T05:00:31.529Z",
   "signature": {
     "alg": "Ed25519",
     "keyId": "a0abab943be040c386b8d2b1",
-    "sig": "8mY1eIhPuDzkRsYdph+kunuG99FAuR6vjsuMUWcp57GsvwLbKjKLVLzV0GZbBfB3XCFM9qN+RGFFQBJ7Xu23DA=="
+    "sig": "Scfzbt3iYGLYU+WDNpss7XUJqp1UTOaPOklkvwipwbGh/Uq/QtTSK3ECiM3Psv58uLGFdq7lKCNKMvheS83rCw=="
   }
 }
